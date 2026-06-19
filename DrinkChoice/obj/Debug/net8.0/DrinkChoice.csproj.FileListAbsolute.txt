@@ -1,0 +1,14 @@
+D:\cdac\.NET PRogramming\After Interface\DrinkChoice\bin\Debug\net8.0\DrinkChoice.exe
+D:\cdac\.NET PRogramming\After Interface\DrinkChoice\bin\Debug\net8.0\DrinkChoice.deps.json
+D:\cdac\.NET PRogramming\After Interface\DrinkChoice\bin\Debug\net8.0\DrinkChoice.runtimeconfig.json
+D:\cdac\.NET PRogramming\After Interface\DrinkChoice\bin\Debug\net8.0\DrinkChoice.dll
+D:\cdac\.NET PRogramming\After Interface\DrinkChoice\bin\Debug\net8.0\DrinkChoice.pdb
+D:\cdac\.NET PRogramming\After Interface\DrinkChoice\obj\Debug\net8.0\DrinkChoice.GeneratedMSBuildEditorConfig.editorconfig
+D:\cdac\.NET PRogramming\After Interface\DrinkChoice\obj\Debug\net8.0\DrinkChoice.AssemblyInfoInputs.cache
+D:\cdac\.NET PRogramming\After Interface\DrinkChoice\obj\Debug\net8.0\DrinkChoice.AssemblyInfo.cs
+D:\cdac\.NET PRogramming\After Interface\DrinkChoice\obj\Debug\net8.0\DrinkChoice.csproj.CoreCompileInputs.cache
+D:\cdac\.NET PRogramming\After Interface\DrinkChoice\obj\Debug\net8.0\DrinkChoice.dll
+D:\cdac\.NET PRogramming\After Interface\DrinkChoice\obj\Debug\net8.0\refint\DrinkChoice.dll
+D:\cdac\.NET PRogramming\After Interface\DrinkChoice\obj\Debug\net8.0\DrinkChoice.pdb
+D:\cdac\.NET PRogramming\After Interface\DrinkChoice\obj\Debug\net8.0\DrinkChoice.genruntimeconfig.cache
+D:\cdac\.NET PRogramming\After Interface\DrinkChoice\obj\Debug\net8.0\ref\DrinkChoice.dll
