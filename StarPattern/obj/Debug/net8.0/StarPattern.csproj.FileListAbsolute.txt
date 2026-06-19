@@ -1,0 +1,14 @@
+D:\cdac\.NET PRogramming\After Interface\StarPattern\bin\Debug\net8.0\StarPattern.exe
+D:\cdac\.NET PRogramming\After Interface\StarPattern\bin\Debug\net8.0\StarPattern.deps.json
+D:\cdac\.NET PRogramming\After Interface\StarPattern\bin\Debug\net8.0\StarPattern.runtimeconfig.json
+D:\cdac\.NET PRogramming\After Interface\StarPattern\bin\Debug\net8.0\StarPattern.dll
+D:\cdac\.NET PRogramming\After Interface\StarPattern\bin\Debug\net8.0\StarPattern.pdb
+D:\cdac\.NET PRogramming\After Interface\StarPattern\obj\Debug\net8.0\StarPattern.GeneratedMSBuildEditorConfig.editorconfig
+D:\cdac\.NET PRogramming\After Interface\StarPattern\obj\Debug\net8.0\StarPattern.AssemblyInfoInputs.cache
+D:\cdac\.NET PRogramming\After Interface\StarPattern\obj\Debug\net8.0\StarPattern.AssemblyInfo.cs
+D:\cdac\.NET PRogramming\After Interface\StarPattern\obj\Debug\net8.0\StarPattern.csproj.CoreCompileInputs.cache
+D:\cdac\.NET PRogramming\After Interface\StarPattern\obj\Debug\net8.0\StarPattern.dll
+D:\cdac\.NET PRogramming\After Interface\StarPattern\obj\Debug\net8.0\refint\StarPattern.dll
+D:\cdac\.NET PRogramming\After Interface\StarPattern\obj\Debug\net8.0\StarPattern.pdb
+D:\cdac\.NET PRogramming\After Interface\StarPattern\obj\Debug\net8.0\StarPattern.genruntimeconfig.cache
+D:\cdac\.NET PRogramming\After Interface\StarPattern\obj\Debug\net8.0\ref\StarPattern.dll

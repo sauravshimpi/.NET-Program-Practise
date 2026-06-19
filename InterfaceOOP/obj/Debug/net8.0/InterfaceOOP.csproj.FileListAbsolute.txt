@@ -1,0 +1,14 @@
+D:\cdac\.NET PRogramming\After Interface\InterfaceOOP\obj\Debug\net8.0\InterfaceOOP.GeneratedMSBuildEditorConfig.editorconfig
+D:\cdac\.NET PRogramming\After Interface\InterfaceOOP\obj\Debug\net8.0\InterfaceOOP.AssemblyInfoInputs.cache
+D:\cdac\.NET PRogramming\After Interface\InterfaceOOP\obj\Debug\net8.0\InterfaceOOP.AssemblyInfo.cs
+D:\cdac\.NET PRogramming\After Interface\InterfaceOOP\obj\Debug\net8.0\InterfaceOOP.csproj.CoreCompileInputs.cache
+D:\cdac\.NET PRogramming\After Interface\InterfaceOOP\bin\Debug\net8.0\InterfaceOOP.exe
+D:\cdac\.NET PRogramming\After Interface\InterfaceOOP\bin\Debug\net8.0\InterfaceOOP.deps.json
+D:\cdac\.NET PRogramming\After Interface\InterfaceOOP\bin\Debug\net8.0\InterfaceOOP.runtimeconfig.json
+D:\cdac\.NET PRogramming\After Interface\InterfaceOOP\bin\Debug\net8.0\InterfaceOOP.dll
+D:\cdac\.NET PRogramming\After Interface\InterfaceOOP\bin\Debug\net8.0\InterfaceOOP.pdb
+D:\cdac\.NET PRogramming\After Interface\InterfaceOOP\obj\Debug\net8.0\InterfaceOOP.dll
+D:\cdac\.NET PRogramming\After Interface\InterfaceOOP\obj\Debug\net8.0\refint\InterfaceOOP.dll
+D:\cdac\.NET PRogramming\After Interface\InterfaceOOP\obj\Debug\net8.0\InterfaceOOP.pdb
+D:\cdac\.NET PRogramming\After Interface\InterfaceOOP\obj\Debug\net8.0\InterfaceOOP.genruntimeconfig.cache
+D:\cdac\.NET PRogramming\After Interface\InterfaceOOP\obj\Debug\net8.0\ref\InterfaceOOP.dll
